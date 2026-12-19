@@ -1,8 +1,10 @@
 {
   "name": "writespace",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "homepage": "https://anaconline.github.io/WriteSpace/",
+  "description": "A tiny writing desk in your browser. Scribble diary notes, stack Trello-ish cards, drag stickers with colored borders — then refresh to keep only the mockups. No account, no cloud.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
